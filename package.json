@@ -28,7 +28,7 @@
   "devDependencies": {
     "@machinomy/types-readable-stream": "git+https://github.com/machinomy/types-readable-stream.git",
     "@types/node": "^10.11.4",
-    "mocha": "^2.4.5"
+    "mocha": "^11.7.6"
   },
   "scripts": {
     "test": "mocha --reporter spec"
